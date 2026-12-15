@@ -77,6 +77,6 @@ Cybersecurity Graduate | Aspiring SOC Analyst | IT Support
 
 The complete technical report includes detailed lab configurations, command execution, screenshots, verified test results, troubleshooting methodology, and lessons learned.
 
-[View Full Project Report (PDF)](Project-01-Linux-Networking-Public-Portfolio.pdf)
+[Download Full Project Report (PDF)](./Project-01-Linux-Networking-Public-Portfolio.pdf?raw=true)
 
 Sensitive system identifiers and private network information have been redacted for public sharing.
